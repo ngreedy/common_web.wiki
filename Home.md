@@ -1,16 +1,17 @@
-1. 
+1. letCode : 基础代码练习 https://leetcode.com/problemset/algorithms/ 
+2. Android组件库  ： http://www.android-doc.com/guide/components/index.html 
+3. greate code example : https://www.codota.com/
+4. Android 周报 ：http://androidweekly.net/
+5. Android开发者官方api : https://developer.android.google.cn/index.html
+
+
+
+
+1.
 2.
 3.
-4.
-
-
-
-
-1.letCode : 基础代码练习 https://leetcode.com/problemset/algorithms/ 
-2.Android组件库  ： http://www.android-doc.com/guide/components/index.html 
-3.greate code example : https://www.codota.com/
- 4.Android 周报 ：http://androidweekly.net/
- 5.Android开发者官方api : https://developer.android.google.cn/index.html
+ 4.
+ 5.
 
 6.Android项目开发 教你实现Periscope点赞效果 : http://www.jb51.net/article/77260.htm 7.Android  问题社区 ：https://segmentfault.com/t/android 8.比较好的内存优化策略: http://blog.csdn.net/hewence1/article/details/39004301 9.Yutobe 引入视频 : http://www.thinksaas.cn/topics/0/448/448110.html 10.常见EditText 属性: https://my.oschina.net/u/2404790/blog/507923
 
