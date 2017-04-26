@@ -10,7 +10,7 @@
 10. 常见EditText 属性: https://my.oschina.net/u/2404790/blog/507923
 11. 美团技术博客 :	http://tech.meituan.com/ 12.谷歌中文博客 : http://developers.googleblog.cn/ 13.Android 6.0权限 注意事项 :http://jijiaxin89.com/2015/08/30/Android-s-Runtime-Permission/ 14.Facebool 博客 ：https://code.facebook.com/android/ 
 15. 掘金  android社区 :https://juejin.im/welcome/android
-16.腾讯前端团队 :https://code.facebook.com/android/ 
+16.腾讯前端团队 :https://code.facebook.com/android/
 17. Android 开发手册 :https://img.hacpai.com/file/2017/1/eb0998bac7664496b2f1af98e07b08e5-Java.pdf 
 18. GitBook android 参考组件 :https://snowdream.github.io/awesome-android/Widget.html#Recyclerview 
 19. GUI系统  ：http://www.cnblogs.com/samchen2009/p/3364327.html 
