@@ -5,7 +5,7 @@
 5. Android开发者官方api : https://developer.android.google.cn/index.html
 6. Android项目开发 教你实现Periscope点赞效果 : http://www.jb51.net/article/77260.html
 7. Android  问题社区 ：https://segmentfault.com/t/android
-8.比较好的内存优化策略: http://blog.csdn.net/hewence1/article/details/39004301
+8. 比较好的内存优化策略: http://blog.csdn.net/hewence1/article/details/39004301
 9.Yutobe 引入视频 : http://www.thinksaas.cn/topics/0/448/448110.html 
 10.常见EditText 属性: https://my.oschina.net/u/2404790/blog/507923
 11.美团技术博客 :	http://tech.meituan.com/ 12.谷歌中文博客 : http://developers.googleblog.cn/ 13.Android 6.0权限 注意事项 :http://jijiaxin89.com/2015/08/30/Android-s-Runtime-Permission/ 14.Facebool 博客 ：https://code.facebook.com/android/ 15.掘金  android社区 :https://juejin.im/welcome/android
